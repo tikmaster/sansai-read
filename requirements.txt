@@ -1,0 +1,4 @@
+fonttools
+pillow
+numpy
+pypdf
